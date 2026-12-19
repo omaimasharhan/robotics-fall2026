@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "saved_at": "2026-12-17T23:27:48",
+  "activity": "mission_1",
+  "algorithm": "Q-learning",
+  "observations": [
+    "cart_position",
+    "cart_velocity",
+    "pole_angular_velocity",
+    "pole_angle"
+  ],
+  "actions": [
+    -10.0,
+    0.0,
+    10.0
+  ],
+  "reward_function": "1 x alive each step + 1 x cart position + 1 x pole angle",
+  "episodes": 180,
+  "evaluation": {
+    "steps": 114,
+    "cartpole_score": 114.0,
+    "shaped_reward": -21.287748612890333
+  }
+}

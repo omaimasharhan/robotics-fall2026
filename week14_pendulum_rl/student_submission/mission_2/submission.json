@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "mission": "mission_2",
+  "timestamp": "2026-12-18T00:45:38",
+  "student": {
+    "name": "",
+    "student_id": "",
+    "section": ""
+  },
+  "algorithm": "DQN",
+  "observations": [
+    "pole_angle",
+    "cart_position",
+    "pole_angular_velocity",
+    "cart_velocity"
+  ],
+  "actions": [
+    -10.0,
+    0.0,
+    10.0
+  ],
+  "reward_function": "1 x alive each step + 1 x cart position + 1 x pole angular velocity",
+  "settings": {
+    "episodes": 170,
+    "max_steps": 300,
+    "learning_rate": 0.002,
+    "gamma": 0.99,
+    "epsilon": 0.8,
+    "epsilon_min": 0.05,
+    "seed": 7,
+    "q_bins_per_feature": 8,
+    "pole_length": 0.5,
+    "ethical_exploration": false,
+    "animal_position": 0.0,
+    "animal_radius": 0.18
+  },
+  "metrics": {
+    "steps": 126,
+    "mean_abs_cart_fraction": 0.0746
+  },
+  "explanations": {
+    "reward": "I chose this reward function to keep the agent balanced, keep the cart near the center, and minimize the pole's rotation.",
+    "observation": "because the agent needs to know the poles position and movement as well as where the cart is on the track",
+    "action": "because the agent needs to correct the poles balance and sometimes stop pushing",
+    "policy_map": "They show which direction the agent prefers to push in different situations and which states it considers better for balancing the pole"
+  },
+  "activity_gifs": []
+}

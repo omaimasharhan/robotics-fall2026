@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "mission": "mission_1",
+  "timestamp": "2026-12-17T23:37:30",
+  "student": {
+    "name": "",
+    "student_id": "",
+    "section": ""
+  },
+  "algorithm": "Q-learning",
+  "observations": [
+    "cart_position",
+    "cart_velocity",
+    "pole_angular_velocity",
+    "pole_angle"
+  ],
+  "actions": [
+    -10.0,
+    0.0,
+    10.0
+  ],
+  "reward_function": "1 x alive each step + 1 x cart position + 1 x pole angle",
+  "settings": {
+    "episodes": 180,
+    "max_steps": 300,
+    "learning_rate": 0.2,
+    "gamma": 0.99,
+    "epsilon": 0.8,
+    "epsilon_min": 0.05,
+    "seed": 7,
+    "q_bins_per_feature": 8,
+    "pole_length": 0.5,
+    "ethical_exploration": false,
+    "animal_position": 0.0,
+    "animal_radius": 0.18
+  },
+  "metrics": {
+    "steps": 114,
+    "mean_abs_cart_fraction": 0.1265
+  },
+  "explanations": {
+    "reward": "I chose it because I wanted the agent to keep the cart centered and the pole upright while reducing its rotation",
+    "observation": "because the cart position and pole angle help the agent understand its current state and make better decisions to balance the pole",
+    "action": "because the agent needs to push the cart right or left to correct the poles movement and keep it balanced",
+    "policy_map": "The preferred push shows which direction the agent learned to move the cart while the state value shows which situations it considers better or worse for balancing the pole"
+  },
+  "activity_gifs": []
+}
